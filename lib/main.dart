@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:workshop_4sim2_2526/game_details.dart';
+import 'home/inscription.dart';
 
 import 'home/home.dart';
 
@@ -13,7 +15,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: "G-STORE ESPRIT",
-      home: Home(),
+      home: Inscription(),
     );
   }
 }

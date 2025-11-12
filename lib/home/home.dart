@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-
 import 'product_details.dart';
 
 class Home extends StatelessWidget {
